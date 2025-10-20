@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Contact Me</title>
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <main>
+      <article class="article">
+        <div class="btn">
+          <a href="./index.html"> <button>Home</button></a>
+          <a href="./aboutMe.html"><button>About me</button></a>
+        </div>
+      </article>
+      <header class="header">
+        <h2>Contact Me</h2>
+        <p>Have questions or feedback? Fill out the form below.</p>
+      </header>
+      <hr />
+      <form action="" id="contactForm" novalidate>
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          data-testid="test-contact-name"
+          aria-describedby="test-contact-error-name"
+          placeholder="Enter your full name"
+          required
+        />
+        <small id="test-contact-error-name" class="error"></small>
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          data-testid="test-contact-email"
+          aria-describedby="test-contact-error-email"
+          placeholder="name@example.com"
+          required
+        />
+        <small id="test-contact-error-email" class="error"></small>
+
+        <label for="subject">Subject</label>
+        <input
+          type="text"
+          id="subject"
+          name="subject"
+          data-testid="test-contact-subject"
+          aria-describedby="test-contact-error-subject"
+          placeholder="Subject"
+          required
+        />
+        <small id="test-contact-error-subject" class="error"></small>
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          data-testid="test-contact-message"
+          aria-describedby="test-contact-error-message"
+          placeholder="Type your message here..."
+          required
+        ></textarea>
+        <small id="test-contact-error-message" class="error"></small>
+        <div class="submit">
+          <button type="submit" data-testid="test-contact-submit" id="submit">
+            Send Message
+          </button>
+        </div>
+
+        <p
+          id="successMessage"
+          class="success"
+          data-testid="test-contact-success"
+          hidden
+        >
+          ✅ Message sent successfully! I’ll get back to you soon.
+        </p>
+      </form>
+    </main>
+  </body>
+</html>
